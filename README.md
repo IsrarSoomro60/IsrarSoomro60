@@ -1,10 +1,14 @@
 
+<!-- HEADER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0B3D91,100:1E90FF&height=220&section=header&text=Israr%20Ahmed&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Python%20%26%20AI%20Developer&descSize=17&descAlignY=58&animation=fadeIn" width="100%" />
+</p>
 
-\<!-- HEADER -->
-
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0B3D91,100:1E90FF&height=220&section=header&text=Israr%20Ahmed&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Python%20%26%20AI%20Developer&descSize=17&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:0B3D91,100:1E90FF\&height=220\&section=header\&text=Israr%20Ahmed\&fontSize=55\&fontColor=ffffff\&fontAlignY=38\&desc=Software%20Engineering%20Student%20%7C%20Python%20%26%20AI%20Developer\&descSize=17\&descAlignY=58\&animation=fadeIn)" width="100%" /> \</p>
-
-\<p align="center">   \<a href="[https://linkedin.com/in/israrahmedsoomro](https://linkedin.com/in/israrahmedsoomro)">LinkedIn\</a> •   \<a href="mailto\:israr.ahmed.se27\@gmail.com">Email\</a> •   \<a href="[https://github.com/IsrarSoomro60](https://github.com/IsrarSoomro60)">GitHub\</a> \</p>
+<p align="center">
+  <a href="https://linkedin.com/in/israrahmedsoomro">LinkedIn</a> •
+  <a href="mailto:israr.ahmed.se27@gmail.com">Email</a> •
+  <a href="https://github.com/IsrarSoomro60">GitHub</a>
+</p>
 
 ---
 
@@ -16,7 +20,7 @@ I'm particularly interested in the intersection of **Backend Engineering, Artifi
 
 My focus is on building AI-powered applications and intelligent agents that can understand tasks, interact with tools, automate repetitive work, and make everyday processes easier.
 
-I'm interested in solving problems such as:
+### Problems I'm Interested in Solving
 
 - Automating repetitive tasks that consume people's time.
 - Building AI agents that can perform meaningful tasks rather than just generate responses.
@@ -48,7 +52,6 @@ I'm interested in solving problems such as:
 - Developing AI-powered products and automation tools.
 - Creating scalable backend systems and APIs.
 - Exploring how AI can transform businesses and everyday experiences.
-- Continuously learning and experimenting with emerging technologies.
 
 ## Currently Exploring
 
@@ -60,16 +63,22 @@ I'm interested in solving problems such as:
 
 ---
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=IsrarSoomro60&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=IsrarSoomro60\&show_icons=true\&theme=github_dark\&hide_border=true)" height="160"/>   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=IsrarSoomro60&theme=github-dark-blue&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=IsrarSoomro60\&theme=github-dark-blue\&hide_border=true)" height="160"/> \</p>
+<!-- GITHUB STATS -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=IsrarSoomro60&show_icons=true&theme=github_dark&hide_border=true" height="160" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IsrarSoomro60&theme=github-dark-blue&hide_border=true" height="160" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=IsrarSoomro60&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=IsrarSoomro60\&layout=compact\&theme=github_dark\&hide_border=true)"/> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IsrarSoomro60&layout=compact&theme=github_dark&hide_border=true" />
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building intelligent solutions. Solving real problems. Exploring what's possible with AI.\</i>
-\</p>
+<p align="center">
+  <i>Building intelligent solutions. Solving real problems. Exploring what's possible with AI.</i>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,50:0B3D91,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:1E90FF,50:0B3D91,100:0D1117\&height=100\&section=footer)" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,50:0B3D91,100:0D1117&height=100&section=footer" width="100%" />
+</p>
