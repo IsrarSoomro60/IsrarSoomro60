@@ -1,8 +1,4 @@
-
-<!-- HEADER -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0B3D91,100:1E90FF&height=220&section=header&text=Israr%20Ahmed&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Python%20%26%20AI%20Developer&descSize=17&descAlignY=58&animation=fadeIn" width="100%" />
-</p>
+<h1 align="center">Israr Ahmed Soomro</h1>
 
 <!-- INTRODUCTION -->
 <h2 align="center">About Me</h2>
